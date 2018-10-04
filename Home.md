@@ -15,11 +15,11 @@ Robimy statystyki naszej pracy - liczymy velocity.
 Rozbijamy kolejne wymagania na karteczki i planujemy co weźmiemy na kolejny sprint. Historia się powtarza :)
 1. Jeśli gdzieś zauważysz błąd to wystaw Issue. Jest specjalna formatka odnośnie tego co wypadałoby napisać, ale nie będziemy bardzo mocno się tego trzymać, bo na pewno większość błędów będzie łatwa do zreprodukowania.
 1. Priorytety:
-	A. Komentowanie pull requestów
-	B. Issues
-	C. Codacy issues
-	D. Refaktoring
-	E. Nowe zadania
+	1.1. Komentowanie pull requestów
+	1.1. Issues
+	1.1. Codacy issues
+	1.1. Refaktoring
+	1.1. Nowe zadania
 Po zrobieniu karteczki zanim weźmiesz jakąkolwiek inną to musisz obowiązkowo zobaczyć czy są jakieś pull requesty czekające na skomentowanie.
 Musisz napisać swoje uwagi, a jeśli ich nie masz to komentujesz, że wszystko jest ok.
 Jeśli nie masz juz pull requestów do skomentowania to sprawdzasz, czy nie można poprawić jakości kodu. Gdy zauważysz gdzieś błąd albo czegoś brakuje to zgłaszasz Issue.
