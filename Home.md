@@ -1,4 +1,4 @@
-# Słownik:
+# Słownik
 * User Story (US) = wymaganie
 * Karteczka = zadanie
 * Story Points (SP) = abstrakcyjna miara złożoności zadania. Nie ma żadnego przełożenia na czas potrzebny na zrealizowanie zadania, służy tylko i wyłącznie do porównywania zadań ze sobą (które jest trudniejsze, bardziej złożone).
@@ -6,6 +6,7 @@
 * Sprint = okres czasu, w który zobowiązujemy się dostarczyć nowe funkcjonalności, u nas 1 tydzień
 
 # Tablica scrumowa
+
     1. *User Stories* - wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
     1. *Backlog* - tu trafiają podzielone i wyestymowane zadania.
     1. *To Do* - tu trafiają tylko te zadania z kolumny Backlog, które są zaplanowane na najbliższy sprint.
