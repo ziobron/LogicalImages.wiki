@@ -6,17 +6,16 @@
 * Sprint = okres czasu, w który zobowiązujemy się dostarczyć nowe funkcjonalności, u nas 1 tydzień
 
 # Tablica scrumowa
-
-    1. *User Stories* - wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
-    1. *Backlog* - tu trafiają podzielone i wyestymowane zadania.
-    1. *To Do* - tu trafiają tylko te zadania z kolumny Backlog, które są zaplanowane na najbliższy sprint.
-    1. *In progress* - __zadania, nad którymi aktualnie pracujemy. Dla każdego takiego zadania raz dziennie musi pojawić się update na karteczce z informacją ile SP pozostało albo czy coś nas blokuje.__
-    1. *Needs review* - po utworzeniu merge requestu zadania trafiają tutaj
-    1. *Reviewer approved* - po zatwierdzeniu zmian ja przesuwam karteczkę do tej kolumny. Zmiany mogę zmergować ja lub ktokolwiek inny.
-    1. *Done* - zrobione zadania.
+* *User Stories* - wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
+* *Backlog* - tu trafiają podzielone i wyestymowane zadania.
+* *To Do* - tu trafiają tylko te zadania z kolumny Backlog, które są zaplanowane na najbliższy sprint.
+* *In progress* - __zadania, nad którymi aktualnie pracujemy. Dla każdego takiego zadania raz dziennie musi pojawić się update na karteczce z informacją ile SP pozostało albo czy coś nas blokuje.__
+* *Needs review* - po utworzeniu merge requestu zadania trafiają tutaj
+* *Reviewer approved* - po zatwierdzeniu zmian ja przesuwam karteczkę do tej kolumny. Zmiany mogę zmergować ja lub ktokolwiek inny.
+* *Done* - zrobione zadania.
 
 # Numeracja zadań
-Każde zadanie powinno być poprzedzone numerem wymagania do którego ono pochodzi. Wyjątkiem są Issues. Przykład: `[US1] Project skeleton`, `[US1] Add README.md`
+Każde zadanie powinno być poprzedzone numerem wymagania do którego się ono odnosi. Wyjątkiem są Issues. Przykłady: `[US1] Project skeleton`, `[US1] Add README.md`
 
 # Organizacja pracy
 1. Pracujemy poprzez pull requesty
