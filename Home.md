@@ -5,9 +5,7 @@
 * Velocity = liczba punktów (SP), które zespół zrealizował w czasie sprintu
 * Sprint = okres czasu, w który zobowiązujemy się dostarczyć nowe funkcjonalności, u nas 1 tydzień
 
-# Organizacja pracy
-1. Praca poprzez pull requesty
-1. **Tablica scrumowa**
+# Tablica scrumowa
     1. *User Stories* - wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
     1. *Backlog* - tu trafiają podzielone i wyestymowane zadania.
     1. *To Do* - tu trafiają tylko te zadania z kolumny Backlog, które są zaplanowane na najbliższy sprint.
@@ -15,6 +13,12 @@
     1. *Needs review* - po utworzeniu merge requestu zadania trafiają tutaj
     1. *Reviewer approved* - po zatwierdzeniu zmian ja przesuwam karteczkę do tej kolumny. Zmiany mogę zmergować ja lub ktokolwiek inny.
     1. *Done* - zrobione zadania.
+
+# Numeracja zadań
+Każde zadanie powinno być poprzedzone numerem wymagania do którego ono pochodzi. Wyjątkiem są Issues. Przykład: `[US1] Project skeleton`, `[US1] Add README.md`
+
+# Organizacja pracy
+1. Pracujemy poprzez pull requesty
 1. Po planningu robimy screenshot tablicy, aby wiedzieć co zobowiązujemy się dostarczyć w ciągu tego sprintu.
 1. Po tygodniu rozliczamy się ze zobowiązania, zapisujemy ile zadań zrobiliśmy i na ile one były szacowane. Robimy statystyki naszej pracy - liczymy velocity. Rozbijamy kolejne wymagania na zadania i planujemy co weźmiemy na kolejny sprint. Historia się powtarza :)
 1. Jeśli gdzieś zauważysz błąd to wystaw Issue. Jest specjalna formatka odnośnie tego co wypadałoby napisać, ale nie będziemy bardzo mocno się tego trzymać, bo na pewno większość błędów będzie łatwa do zreprodukowania.
