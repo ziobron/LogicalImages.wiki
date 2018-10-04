@@ -8,10 +8,14 @@
 # Organizacja pracy
 1. Praca poprzez pull requesty
 1. **Tablica scrumowa**
-    W kolumnie User Stories są wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
-    Podzielone i wyestymowane zadania trafiają do kolumny Backlog.
-    Z kolumny Backlog do kolumny To Do trafiają tylko te zadania, które są zaplanowane na najbliższy sprint.
-    Robimy screenshot, aby wiedzieć co zobowiązujemy się dostarczyć w ciągu tego sprintu.
+    1. *User Stories* - wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
+    1. *Backlog* - tu trafiają podzielone i wyestymowane zadania.
+    1. *To Do* - tu trafiają tylko te zadania z kolumny Backlog, które są zaplanowane na najbliższy sprint.
+    1. *In progress* - *zadania, nad którymi aktualnie pracujemy. Dla każdego takiego zadania raz dziennie musi pojawić się update na karteczce z informacją ile SP pozostało albo czy coś nas blokuje.*
+    1. *Needs review* - po utworzeniu merge requestu zadania trafiają tutaj
+    1. *Reviewer approved* - po zatwierdzeniu zmian ja przesuwam karteczkę do tej kolumny. Zmiany mogę zmergować ja lub ktokolwiek inny.
+    1. *Done* - zrobione zadania.
+1. Po planningu robimy screenshot tablicy, aby wiedzieć co zobowiązujemy się dostarczyć w ciągu tego sprintu.
 1. Po tygodniu rozliczamy się ze zobowiązania, zapisujemy ile zadań zrobiliśmy i na ile one były szacowane. Robimy statystyki naszej pracy - liczymy velocity. Rozbijamy kolejne wymagania na zadania i planujemy co weźmiemy na kolejny sprint. Historia się powtarza :)
 1. Jeśli gdzieś zauważysz błąd to wystaw Issue. Jest specjalna formatka odnośnie tego co wypadałoby napisać, ale nie będziemy bardzo mocno się tego trzymać, bo na pewno większość błędów będzie łatwa do zreprodukowania.
 1. Priorytety:
