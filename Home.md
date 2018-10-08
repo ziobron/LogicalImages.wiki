@@ -19,6 +19,7 @@ Każde zadanie powinno być poprzedzone numerem wymagania do którego się ono o
 
 # Organizacja pracy
 1. Pracujemy poprzez pull requesty
+1. Biorąc zadanie konwertujemy je na Issue i przypisujemy do siebie.
 1. Po planningu robimy screenshot tablicy, aby wiedzieć co zobowiązujemy się dostarczyć w ciągu tego sprintu.
 1. Po tygodniu rozliczamy się ze zobowiązania, zapisujemy ile zadań zrobiliśmy i na ile one były szacowane. Robimy statystyki naszej pracy - liczymy velocity. Rozbijamy kolejne wymagania na zadania i planujemy co weźmiemy na kolejny sprint. Historia się powtarza :)
 1. Jeśli gdzieś zauważysz błąd to wystaw Issue. Jest specjalna formatka odnośnie tego co wypadałoby napisać, ale nie będziemy bardzo mocno się tego trzymać, bo na pewno większość błędów będzie łatwa do zreprodukowania.
