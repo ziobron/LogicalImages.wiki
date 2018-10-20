@@ -5,10 +5,15 @@
 * Velocity = liczba punktów (SP), które zespół zrealizował w czasie sprintu
 * Sprint = okres czasu, w który zobowiązujemy się dostarczyć nowe funkcjonalności, u nas 1 tydzień
 
-# Tablica scrumowa
-* *User Stories* - wszystkie wymagania posortowane wg kolejności implementacji. Wymagania po kolei są na planningu rozbijane na mniejsze zadania i estymowana jest ich złożoność w SP (tylko kilka pierwszych wymagań, nie wszystkie).
-* *Backlog* - tu trafiają podzielone i wyestymowane zadania.
-* *To Do* - tu trafiają tylko te zadania z kolumny Backlog, które są zaplanowane na najbliższy sprint.
+# Projekty
+## User Stories
+* *To Do* - User Stories, które są do zrobienia
+* *In progress* - User Stories, dla których zostały utworzone zadania, które będą robione w aktualnym sprincie
+* *Done* - User Stories, które zostały w całości zaimplementowane, a praca została zatwierdzona przez @LordLukin.
+
+## Sprint X
+Tablica dla kolejnych sprintów z zaznaczeniem czasu ich trwania.
+* *To Do* - tu są zadania, które są zaplanowane na ten sprint.
 * *In progress* - __zadania, nad którymi aktualnie pracujemy. Dla każdego takiego zadania raz dziennie musi pojawić się update na karteczce z informacją ile SP pozostało albo czy coś nas blokuje.__
 * *Needs review* - po utworzeniu merge requestu zadania trafiają tutaj
 * *Reviewer approved* - po zatwierdzeniu zmian ja przesuwam karteczkę do tej kolumny. Zmiany mogę zmergować ja lub ktokolwiek inny.
@@ -30,4 +35,4 @@ Każde zadanie powinno być poprzedzone numerem wymagania do którego się ono o
     1. Refaktoring
     1. Nowe zadania
 1. Po zrobieniu karteczki zanim weźmiesz jakąkolwiek inną to musisz obowiązkowo zobaczyć czy są jakieś pull requesty czekające na skomentowanie. Musisz napisać swoje uwagi, a jeśli ich nie masz to komentujesz, że wszystko jest ok. Jeśli nie masz już pull requestów do skomentowania to sprawdzasz, czy nie można poprawić jakości kodu. Gdy zauważysz gdzieś błąd albo że czegoś brakuje to zgłaszasz Issue. Następnie możesz przypisać sobie jakieś Issue (z Codacy również). Jeśli uważasz, że któryś kawałek kodu można zrefaktorować to zajmujesz się takim refaktorem uprzednio tworząc na niego zadanie wyestymowane na 0 SP. Jeśli stwierdzisz, że cały projekt jest zrozumiały i czytelny to dopiero wtedy możesz wziąć następną karteczkę z oficjalnych wymagań. Nie dopuszczamy możliwości, że od jednej osoby będzie kilka pull requestów związanych z zadaniami z karteczek czekających na zatwierdzenie.
-1. UWAGA: Pull requesty wymagają sprawdzenia przeze mnie :) i dopiero gdy dam zielone światło to można robić merge'a. Będę zwracał szczególną uwagę na refaktoring, który powinien być robiony na bieżąco jako część zadania.
+1. UWAGA: Pull requesty wymagają sprawdzenia najpierw przez kogoś z zespołu, a potem przez @LordLukin :) Przypisujcie proszę @LordLukin do zrobienia review, jak już ktoś z zespołu zatwierdzi pull requesta.
